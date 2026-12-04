@@ -1,0 +1,2 @@
+"""CatatResik FastAPI Backend package."""
+
